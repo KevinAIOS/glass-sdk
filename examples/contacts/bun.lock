@@ -5,13 +5,19 @@
     "": {
       "name": "local.aios.contacts",
       "dependencies": {
-        "@aios/glass": "file:../../packages/glass",
+        "@aios-glass/glass": "file:../../packages/glass",
       },
     },
   },
   "packages": {
-    "@aios/glass": ["@aios/glass@file:../../packages/glass", { "dependencies": { "eventemitter3": "5.0.1" }, "peerDependencies": { "react": ">=18.0.0" }, "optionalPeers": ["react"] }],
+    "@aios-glass/glass": ["@aios-glass/glass@file:../../packages/glass", { "dependencies": { "eventemitter3": "5.0.1" }, "devDependencies": { "@types/react": "^19.0.0", "typescript": "5.9.3" }, "peerDependencies": { "react": ">=18.0.0" }, "optionalPeers": ["react"] }],
 
-    "@aios/glass/eventemitter3": ["eventemitter3@5.0.1", "", { "bundled": true }, "sha512-GWkBvjiSZK87ELrYOSESUYeVIc9mvLLf/nXalMOS5dYrgZq9o5OVkbZAVM06CVxYsCwH9BDZFPlQTlPA1j4ahA=="],
+    "@types/react": ["@types/react@19.3.3", "", { "dependencies": { "csstype": "^3.2.2" } }, "sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog=="],
+
+    "csstype": ["csstype@3.2.4", "", {}, "sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ=="],
+
+    "typescript": ["typescript@5.9.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="],
+
+    "@aios-glass/glass/eventemitter3": ["eventemitter3@5.0.1", "", { "bundled": true }, "sha512-GWkBvjiSZK87ELrYOSESUYeVIc9mvLLf/nXalMOS5dYrgZq9o5OVkbZAVM06CVxYsCwH9BDZFPlQTlPA1j4ahA=="],
   }
 }

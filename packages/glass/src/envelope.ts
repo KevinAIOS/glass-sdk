@@ -1,7 +1,7 @@
 /**
  * @fileoverview Bridge envelope format.
  *
- * Every message between @aios/glass and LocalMiniappRuntime is wrapped in
+ * Every message between @aios-glass/glass and LocalMiniappRuntime is wrapped in
  * this envelope for request/response correlation.
  *
  *   { payload: {...}, requestId?: string }

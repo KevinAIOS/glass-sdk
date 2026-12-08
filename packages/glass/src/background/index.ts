@@ -1,5 +1,5 @@
 /**
- * @aios/glass/background — background-side SDK entry point.
+ * @aios-glass/glass/background — background-side SDK entry point.
  *
  * Imported from a miniapp's `src/background/index.ts` to access the
  * per-miniapp `MiniappSession` and its typed `session.*` module
@@ -7,7 +7,7 @@
  * miniapp.
  *
  * What's NOT in this entry point:
- *   - `aios` WebView global (UI-only — import from `@aios/glass/ui`).
+ *   - `aios` WebView global (UI-only — import from `@aios-glass/glass/ui`).
  *   - `AiosProvider` / React hooks (UI-only).
  *   - Any DOM-bound API. The JSContext has no DOM.
  *
@@ -114,7 +114,7 @@ export {AiosRpcError, AiosRpcTimeoutError} from "../modules/ui"
 
 // Argument enums + option types — for authors writing controllers that pass
 // these into session.* method calls (or that build typed helpers around them).
-// Intentionally NOT re-exported from `@aios/glass/ui` — the WebView half
+// Intentionally NOT re-exported from `@aios-glass/glass/ui` — the WebView half
 // never touches these directly. UI talks to background via aios.send with
 // the author's own `Channels` registry; background is where these enums show
 // up as method args.

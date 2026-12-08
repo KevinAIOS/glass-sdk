@@ -2,9 +2,9 @@
  * Compile-time test for the two-layer SDK split.
  *
  * The package exports two sub-paths with distinct type-roots:
- *   - `@aios/glass/background` exposes `MiniappSession` + module
+ *   - `@aios-glass/glass/background` exposes `MiniappSession` + module
  *     types; it does NOT declare the `aios` global.
- *   - `@aios/glass/ui` exposes the `AiosUiGlobal` / `AiosTyped`
+ *   - `@aios-glass/glass/ui` exposes the `AiosUiGlobal` / `AiosTyped`
  *     types + React adapters. It deliberately does NOT declare a
  *     `var aios` on `globalThis` — that would lock every consumer
  *     into the SDK's default `Record<string, unknown>` channel shape
@@ -22,7 +22,7 @@
  * become reachable on the wrong path, which is the contract we want.
  */
 
-// ----- @aios/glass/background ---------------------------------------
+// ----- @aios-glass/glass/background ---------------------------------------
 import {registerMiniapp} from "./background/index"
 import type {MiniappSession, UIModule} from "./background/index"
 
@@ -40,7 +40,7 @@ type _RegisteredSession = Parameters<_RegisteredHandler>[0]
 type _Assert<T extends true> = T
 export type _TypedBackground = _Assert<_RegisteredSession["ui"] extends UIModule<_TestChannels> ? true : false>
 
-// ----- @aios/glass/ui -----------------------------------------------
+// ----- @aios-glass/glass/ui -----------------------------------------------
 import type {AiosUiGlobal, AiosTyped} from "./ui/index"
 
 // ✅ AiosUiGlobal is reachable from the ui entry.

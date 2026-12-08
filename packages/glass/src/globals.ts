@@ -44,7 +44,7 @@ export interface AIOSGlassGlobals {
   /**
    * The host's current color scheme. Miniapps can follow this to match the
    * phone's appearance. Updates at runtime arrive via the session's
-   * `colorScheme` event — see `useColorScheme()` in @aios/glass/react.
+   * `colorScheme` event — see `useColorScheme()` in @aios-glass/glass/react.
    */
   colorScheme?: MiniappColorScheme
 }

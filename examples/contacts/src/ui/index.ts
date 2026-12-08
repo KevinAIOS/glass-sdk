@@ -1,4 +1,4 @@
-import {requestData, readDataSource, revokeData, type DataResult, type DataTask} from "@aios/glass/ui"
+import {requestData, readDataSource, revokeData, type DataResult, type DataTask} from "@aios-glass/glass/ui"
 import {contactsNeed, validateContacts, filterPeople, type Contacts, type Person} from "./model"
 const get = <T extends HTMLElement>(id: string) => document.getElementById(id) as T
 let result: DataResult<Contacts> | undefined,

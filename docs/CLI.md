@@ -1,4 +1,4 @@
-# aios-glass CLI（`@aios/glass-cli` 0.2.0）
+# aios-glass CLI（`@aios-glass/glass-cli` 0.2.0）
 
 源码：`packages/glass-cli/src/{cli,commands,catalog}.ts`（冻结源，未改）。产物：`packages/glass-cli/dist/cli.js`（`bin.aios-glass`），需要 Bun 运行。
 
@@ -23,4 +23,4 @@
 
 ## 说明
 
-本仓库里的 `create` 已包含一行兼容补丁：先 `mkdir` 再拷模板时 `errorOnExist` 为 `false`，避免在 Bun 1.4 / Node 24 下因目标目录刚被创建而报 `ERR_FS_CP_EEXIST`。目录仍由 `mkdir` 独占创建，`force: false` 仍不覆盖已有文件。`@aios/glass-cli` 版本仍是 0.2.0。尚未单独验证 Bun 1.2.x（`engines` 下限）的行为。
+本仓库里的 `create` 已包含一行兼容补丁：先 `mkdir` 再拷模板时 `errorOnExist` 为 `false`，避免在 Bun 1.4 / Node 24 下因目标目录刚被创建而报 `ERR_FS_CP_EEXIST`。目录仍由 `mkdir` 独占创建，`force: false` 仍不覆盖已有文件。`@aios-glass/glass-cli` 版本仍是 0.2.0。尚未单独验证 Bun 1.2.x（`engines` 下限）的行为。

@@ -1,5 +1,5 @@
 /**
- * @fileoverview Transport abstraction for @aios/glass.
+ * @fileoverview Transport abstraction for @aios-glass/glass.
  *
  * Two v1 implementations:
  *   - PostMessageTransport — inside AIOSGlass WebView, uses window.ReactNativeWebView

@@ -1,4 +1,4 @@
-import {registerApp} from "@aios/glass/background"
+import {registerApp} from "@aios-glass/glass/background"
 import type {Channels} from "../shared/channels"
 
 registerApp<Channels>((session) => {

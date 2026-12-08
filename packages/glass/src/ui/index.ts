@@ -1,5 +1,5 @@
 /**
- * @aios/glass/ui — WebView-side SDK entry point.
+ * @aios-glass/glass/ui — WebView-side SDK entry point.
  *
  * Imported from a miniapp's `src/ui/main.tsx` (or equivalent) to access
  * the `aios` WebView global, React hooks, and the `AiosProvider`
@@ -104,7 +104,7 @@ export {useRpc, type RpcCallable} from "../react/useRpc"
  * Usage (in your miniapp's `src/shared/channels.ts`):
  *
  * ```ts
- * import type {AiosTyped} from "@aios/glass/ui"
+ * import type {AiosTyped} from "@aios-glass/glass/ui"
  *
  * export interface Channels {
  *   "live-transcript": {text: string}

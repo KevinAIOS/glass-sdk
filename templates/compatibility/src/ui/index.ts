@@ -1,4 +1,4 @@
-import {onHostReady} from "@aios/glass/ui/bridge"
+import {onHostReady} from "@aios-glass/glass/ui/bridge"
 import type {Channels} from "../shared/channels"
 onHostReady<Channels>((aios) => {
   const faces = ["づ(^_^)づ", "ᕕ(^_^)ᕗ", "ᕙ(^_^)ᕗ", "٩(^‿^)۶", "\\(^o^)/", "b(^_^)d"]

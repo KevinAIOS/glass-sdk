@@ -3,7 +3,7 @@
  *
  * The registry itself lives in `../internal/languages` (single
  * source of truth shared with the cloud). This module re-exports the types so
- * miniapps import everything from `@aios/glass`, and adds the throwing
+ * miniapps import everything from `@aios-glass/glass`, and adds the throwing
  * validators the typed module surfaces (`transcription.*`, `translation.*`)
  * call on every language parameter.
  *

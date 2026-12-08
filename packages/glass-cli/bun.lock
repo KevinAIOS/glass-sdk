@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "@aios/glass-cli",
+      "name": "@aios-glass/glass-cli",
       "dependencies": {
         "typescript": "5.9.3",
       },

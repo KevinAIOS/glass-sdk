@@ -5,8 +5,8 @@
  * file's `bindExperience`) and the server Deno shim, which implements the same
  * `Session` without importing the SDK.
  *
- *   import {defineExperience} from "@aios/glass/experience"
- *   import {registerApp} from "@aios/glass/background"
+ *   import {defineExperience} from "@aios-glass/glass/experience"
+ *   import {registerApp} from "@aios-glass/glass/background"
  *   const experience = defineExperience({onTimer: async (ev, s) => {await s.output.speak("到时间了")}})
  *   export default experience
  *   registerApp(experience)

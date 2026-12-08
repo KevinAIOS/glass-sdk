@@ -1,11 +1,11 @@
 /**
- * @aios/glass — SDK for building AIOSGlass local miniapps.
+ * @aios-glass/glass — SDK for building AIOSGlass local miniapps.
  *
  * Public entry point. Consumers do:
  *
- *   import {MiniappSession} from "@aios/glass"            // background JSContext
- *   import {useColorScheme} from "@aios/glass/react"      // UI WebView hooks
- *   import {MiniappRequestType} from "@aios/glass/protocol"
+ *   import {MiniappSession} from "@aios-glass/glass"            // background JSContext
+ *   import {useColorScheme} from "@aios-glass/glass/react"      // UI WebView hooks
+ *   import {MiniappRequestType} from "@aios-glass/glass/protocol"
  */
 
 import {installDevReloadListenerIfDevMode} from "./dev-reload"

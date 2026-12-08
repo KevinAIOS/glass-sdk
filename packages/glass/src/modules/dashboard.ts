@@ -18,7 +18,7 @@ export class DashboardAPI {
 
   setContent(mode: DashboardMode, content: string): void {
     if (!this.warned) {
-      console.warn("[@aios/glass] dashboard.setContent() is deferred in v1.")
+      console.warn("[@aios-glass/glass] dashboard.setContent() is deferred in v1.")
       this.warned = true
     }
     // Still forward so the phone can log/ignore consistently.

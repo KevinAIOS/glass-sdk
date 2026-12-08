@@ -78,7 +78,7 @@ export async function create(project: string, id: string, template = "reference"
       version: manifest.version,
       private: true,
       type: "module",
-      dependencies: {"@aios/glass": "file:.toolchain/glass.tgz"},
+      dependencies: {"@aios-glass/glass": "file:.toolchain/glass.tgz"},
     })
     console.log(
       `AIOS project created: ${project}\nRun bun install, then aios-glass build and aios-glass pack in the project.`,
@@ -141,7 +141,7 @@ export async function build(project: string) {
     await writeJson(join(staging, "miniapp.json"), toHostManifest(manifest))
     await writeJson(join(staging, "aios-build.json"), {
       schema: 1,
-      sdk: `@aios/glass@${JSON.parse(await readFile(join(project, "node_modules/@aios/glass/package.json"), "utf8")).version}`,
+      sdk: `@aios-glass/glass@${JSON.parse(await readFile(join(project, "node_modules/@aios-glass/glass/package.json"), "utf8")).version}`,
       id: manifest.id,
       version: manifest.version,
     })

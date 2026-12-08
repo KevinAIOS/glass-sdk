@@ -1,4 +1,4 @@
-import {onHostReady} from "@aios/glass/ui/bridge"
+import {onHostReady} from "@aios-glass/glass/ui/bridge"
 import type {Channels} from "../shared/channels"
 const status = document.querySelector<HTMLElement>("#status")!
 const count = document.querySelector<HTMLElement>("#count")!

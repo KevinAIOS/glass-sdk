@@ -1,4 +1,4 @@
-import {registerMiniapp} from "@aios/glass/background"
+import {registerMiniapp} from "@aios-glass/glass/background"
 
 const FACES = ["づ(^_^)づ", "ᕕ(^_^)ᕗ", "ᕙ(^_^)ᕗ", "٩(^‿^)۶", "\\(^o^)/", "b(^_^)d"]
 

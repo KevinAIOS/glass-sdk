@@ -1,4 +1,4 @@
-import type {AiosTyped, Rpc} from "@aios/glass/ui"
+import type {AiosTyped, Rpc} from "@aios-glass/glass/ui"
 export interface Channels {
   counter: Rpc<{increment: boolean}, {count: number; hostReady: boolean}>
 }

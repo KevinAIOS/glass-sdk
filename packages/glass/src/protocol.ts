@@ -1,8 +1,8 @@
 /**
- * @fileoverview Wire protocol for @aios/glass.
+ * @fileoverview Wire protocol for @aios-glass/glass.
  *
  * Fresh miniapp-naming enum values. No legacy tpa_/app_/applet_ prefixes.
- * These values are the contract between @aios/glass (running in a WebView)
+ * These values are the contract between @aios-glass/glass (running in a WebView)
  * and LocalMiniappRuntime (running on the phone).
  *
  * IMPORTANT: This file has no runtime dependency on the retired cloud SDK.

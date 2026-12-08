@@ -12,7 +12,7 @@ const sha = (text: string) => createHash("sha256").update(text).digest("hex")
 const rename = (text: string) =>
   text
     .replaceAll("@mentra/cloud-protocol/languages", "../internal/languages")
-    .replaceAll("@mentra/miniapp", "@aios/glass")
+    .replaceAll("@mentra/miniapp", "@aios-glass/glass")
     .replaceAll("Mentra-hosted", "Host-configured")
     .replaceAll("Mentra hosts the stream", "a configured Host relay serves the stream")
     .replaceAll("Mapbox Navigation SDK", "configured navigation provider")

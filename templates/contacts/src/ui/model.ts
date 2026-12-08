@@ -1,4 +1,4 @@
-import type {DataNeed, DataSchema, DataResult} from "@aios/glass/ui"
+import type {DataNeed, DataSchema, DataResult} from "@aios-glass/glass/ui"
 export type Conversation = {id: string; date: string; summary: string; sourceIds: string[]}
 export type Commitment = {text: string; status: string; sourceIds: string[]}
 export type Person = {
