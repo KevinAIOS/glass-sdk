@@ -25,6 +25,7 @@ import { SimpleStorage } from "./modules/storage";
 import { SpeakerModule } from "./modules/speaker";
 import { StreamModule } from "./modules/stream";
 import { SystemModule } from "./modules/system";
+import { ExperiencesModule } from "./modules/experiences";
 import { MiniappsModule } from "./modules/miniapps";
 import { ActionsModule } from "./modules/actions";
 import { BlobModule } from "./modules/blob";
@@ -197,6 +198,7 @@ export declare class MiniappSession<TChannels extends object = any> {
      * Inter-miniapp lifecycle + discovery (list / start / stop). SYSTEM-only —
      * calls reject with NOT_PERMITTED unless this miniapp is a system app.
      */
+    readonly experiences: ExperiencesModule;
     readonly miniapps: MiniappsModule;
     /**
      * Inter-miniapp action layer. `invoke` (SYSTEM-only) calls another miniapp's

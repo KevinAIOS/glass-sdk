@@ -296,7 +296,7 @@
       "output": "src/session.test.ts"
     },
     "mobile/modules/miniapp/src/session.ts": {
-      "sha256": "2345fd52b2f2a397866d38ab60def743d629e6f8fa496841ee7e23f718baf675",
+      "sha256": "b74196df31e849192ffebf9df8c444dcccc462cdc461b234b370af50c2b0790d",
       "output": "src/session.ts"
     },
     "mobile/modules/miniapp/src/speaker-state-and-dismissed.test.ts": {
@@ -350,6 +350,10 @@
     "cloud-v2/packages/protocol/src/languages.ts": {
       "sha256": "0bd7cd4bd5acdcb3ef3f63668320aae65e1da75786b2931aa33f57c881676f9d",
       "output": "src/internal/languages.ts"
+    },
+    "mobile/modules/miniapp/src/modules/experiences.ts": {
+      "sha256": "43a749b303069dc20a4beee0ffcc8e53b594f2b99d51354b8f2f07b1199ab9f2",
+      "output": "src/modules/experiences.ts"
     }
   }
 }

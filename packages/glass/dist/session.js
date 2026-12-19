@@ -40,6 +40,7 @@ import { SimpleStorage } from "./modules/storage";
 import { SpeakerModule } from "./modules/speaker";
 import { StreamModule } from "./modules/stream";
 import { SystemModule } from "./modules/system";
+import { ExperiencesModule } from "./modules/experiences";
 import { MiniappsModule } from "./modules/miniapps";
 import { ActionsModule } from "./modules/actions";
 import { BlobModule } from "./modules/blob";
@@ -143,6 +144,7 @@ export class MiniappSession {
         this.transcription = new TranscriptionModule(this);
         this.translation = new TranslationModule(this);
         this.ui = new UIModuleImpl(this);
+        this.experiences = new ExperiencesModule(this);
         this.miniapps = new MiniappsModule(this);
         this.actions = new ActionsModule(this);
         this.perception = new PerceptionModule(this);

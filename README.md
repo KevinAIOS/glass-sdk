@@ -6,6 +6,10 @@
 
 设备契约在单独的公开仓库 [KevinAIOS/glass-contract](https://github.com/KevinAIOS/glass-contract)。Host↔运行时契约在单独的公开仓库 [KevinAIOS/host-runtime-contract](https://github.com/KevinAIOS/host-runtime-contract)（契约版本 v0.1.0，与本仓库标签或体验编写面契约的 v0.1.0 不是同一份）。Reality Runtime 的最小核心实现见 [KevinAIOS/reality-runtime](https://github.com/KevinAIOS/reality-runtime)。
 
+## Mini App 创建个人 Experience
+
+本仓库的 Glass SDK 0.5.1 增加 [`session.experiences.create`](docs/会话能力.md#从-mini-app-添加-experience)，代码运行协议仍为 0.5.0。现有 0.5.0 应用也能通过 `session.auth.fetch` 向同一接口发送请求。使用手机 API 地址 `https://api.kevinaios.com:8443`。成功后角色出现在当前用户的「我的 Experience」，由用户决定何时开启。
+
 ## 这是什么
 
 开发者正路是：

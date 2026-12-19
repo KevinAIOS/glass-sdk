@@ -1,6 +1,6 @@
 {
   "name": "@aios-glass/glass",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "AIOS Glass local application SDK",
   "license": "Apache-2.0",
   "type": "module",
